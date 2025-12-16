@@ -1,0 +1,170 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f8fafc
+}
+
+.main {
+    margin-left: 260px;
+    flex: 1;
+    padding: 32px
+}
+
+@media(max-width:968px) {
+    .main {
+        margin-left: 0
+    }
+}
+
+.header {
+    margin-bottom: 32px
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 8px
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #64748b;
+    margin: 0
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px
+}
+
+.statCard {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    transition: all 0.3s
+}
+
+.statCard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15)
+}
+
+.statIcon {
+    font-size: 40px;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    border-radius: 12px
+}
+
+.statContent {
+    flex: 1
+}
+
+.statLabel {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+    margin-bottom: 4px
+}
+
+.statValue {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 4px
+}
+
+.statChange {
+    font-size: 12px;
+    color: #10b981;
+    font-weight: 600
+}
+
+.section {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1)
+}
+
+.sectionTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0 0 20px
+}
+
+.tableContainer {
+    overflow-x: auto
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.table thead {
+    background: #f8fafc
+}
+
+.table th {
+    text-align: left;
+    padding: 12px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase
+}
+
+.table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #1e293b
+}
+
+.orderId {
+    font-weight: 600;
+    font-family: monospace
+}
+
+.amount {
+    font-weight: 600
+}
+
+.status-pending {
+    padding: 4px 12px;
+    background: #fef3c7;
+    color: #92400e;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600
+}
+
+.status-confirmed {
+    padding: 4px 12px;
+    background: #dbeafe;
+    color: #1e40af;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600
+}
+
+.status-delivered {
+    padding: 4px 12px;
+    background: #d1fae5;
+    color: #065f46;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600
+}

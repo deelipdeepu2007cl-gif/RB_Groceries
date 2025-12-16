@@ -1,0 +1,64 @@
+.main {
+    padding: var(--space-8);
+    background: var(--color-background);
+    min-height: 100vh;
+}
+
+.formContainer {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.title {
+    font-family: var(--font-playfair);
+    font-size: var(--text-2xl);
+    color: var(--color-primary);
+    margin-bottom: var(--space-6);
+    text-align: center;
+}
+
+.card {
+    padding: var(--space-8);
+}
+
+.formGroup {
+    margin-bottom: var(--space-6);
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: var(--space-2);
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    font-weight: var(--font-medium);
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+}
+
+.checkboxGroup {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-6);
+}
+
+.checkboxGroup label {
+    font-size: var(--text-sm);
+    color: var(--color-text-primary);
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-4);
+    margin-top: var(--space-8);
+}
+
+.backButton {
+    margin-bottom: var(--space-4);
+}

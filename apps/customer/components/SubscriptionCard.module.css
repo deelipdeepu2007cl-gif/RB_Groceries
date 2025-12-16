@@ -1,0 +1,103 @@
+.subscriptionCard {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+    color: var(--color-text-inverse);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    box-shadow: var(--shadow-xl);
+    position: relative;
+    overflow: hidden;
+}
+
+.subscriptionCard::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: var(--space-6);
+}
+
+.title {
+    font-family: var(--font-playfair), var(--font-display);
+    font-size: var(--text-3xl);
+    font-weight: var(--font-bold);
+    margin-bottom: var(--space-2);
+    color: var(--color-text-inverse);
+}
+
+.subtitle {
+    font-size: var(--text-base);
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: var(--font-normal);
+}
+
+.badge {
+    background: var(--color-accent);
+    color: var(--color-primary);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+}
+
+.deliveryInfo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.infoItem {
+    position: relative;
+    z-index: 1;
+}
+
+.infoLabel {
+    font-size: var(--text-sm);
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: var(--space-1);
+}
+
+.infoValue {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-bold);
+    color: var(--color-text-inverse);
+}
+
+.actions {
+    display: flex;
+    gap: var(--space-4);
+}
+
+.actionButton {
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .subscriptionCard {
+        padding: var(--space-6);
+    }
+
+    .title {
+        font-size: var(--text-2xl);
+    }
+
+    .deliveryInfo {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,49 @@
+.card {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-base);
+    transition: all var(--transition-base);
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+/* Padding variants */
+.compact {
+    padding: var(--space-4);
+}
+
+.normal {
+    padding: var(--space-6);
+}
+
+.spacious {
+    padding: var(--space-8);
+}
+
+/* Elevation variants */
+.flat {
+    box-shadow: none;
+    border: 1px solid var(--color-border);
+}
+
+.elevated {
+    box-shadow: var(--shadow-md);
+}
+
+.floating {
+    box-shadow: var(--shadow-xl);
+}
+
+/* Interactive */
+.interactive {
+    cursor: pointer;
+}
+
+.interactive:active {
+    transform: translateY(0);
+    box-shadow: var(--shadow-base);
+}

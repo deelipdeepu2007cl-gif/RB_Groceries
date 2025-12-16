@@ -1,0 +1,157 @@
+.main {
+    padding: var(--space-8);
+    background: var(--color-background);
+    min-height: 100vh;
+}
+
+.loadingState,
+.errorState {
+    text-align: center;
+    padding: var(--space-8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+}
+
+.spinner {
+    font-size: 48px;
+    margin-bottom: var(--space-4);
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.backButton {
+    margin-bottom: var(--space-4);
+    display: inline-flex;
+    align-items: center;
+    color: var(--color-text-secondary);
+}
+
+.pageHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-6);
+}
+
+.title {
+    font-family: var(--font-playfair);
+    font-size: var(--text-2xl);
+    color: var(--color-primary);
+}
+
+.statusBadge {
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    text-transform: capitalize;
+}
+
+.pending {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.confirmed {
+    background: #DBEAFE;
+    color: #1E40AF;
+}
+
+.delivered {
+    background: #D1FAE5;
+    color: #065F46;
+}
+
+.grid {
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: 1fr;
+}
+
+.card {
+    padding: var(--space-6);
+    margin-bottom: var(--space-6);
+}
+
+.cardTitle {
+    font-size: var(--text-lg);
+    font-weight: var(--font-semibold);
+    color: var(--color-primary);
+    margin-bottom: var(--space-4);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--space-2);
+}
+
+.itemsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.itemRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: var(--space-3);
+    border-bottom: 1px dotted var(--color-border);
+}
+
+.itemInfo {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.itemName {
+    color: var(--color-text-primary);
+    font-weight: var(--font-medium);
+}
+
+.itemQuantity {
+    color: var(--color-text-secondary);
+}
+
+.itemPrice {
+    font-weight: var(--font-semibold);
+    color: var(--color-primary);
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    font-weight: var(--font-bold);
+    font-size: var(--text-lg);
+    margin-top: var(--space-4);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border);
+}
+
+.totalValue {
+    color: var(--color-secondary);
+}
+
+.infoRow {
+    margin-bottom: var(--space-4);
+}
+
+.label {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-1);
+}
+
+.value {
+    font-weight: var(--font-medium);
+    color: var(--color-text-primary);
+}

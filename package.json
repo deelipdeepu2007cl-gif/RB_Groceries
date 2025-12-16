@@ -1,0 +1,39 @@
+{
+  "name": "reality-groceries",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium grocery and milk delivery platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:customer": "npm run dev --workspace=apps/customer",
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "dev:delivery": "npm run dev --workspace=apps/delivery",
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:partner": "npm run dev --workspace=apps/partner",
+    "build:customer": "npm run build --workspace=apps/customer",
+    "build:admin": "npm run build --workspace=apps/admin",
+    "build:delivery": "npm run build --workspace=apps/delivery",
+    "build:api": "npm run build --workspace=apps/api",
+    "build:all": "npm run build:api && npm run build:customer && npm run build:admin && npm run build:delivery",
+    "test": "jest",
+    "test:api": "jest --workspace=apps/api",
+    "test:customer": "jest --workspace=apps/customer",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.0.4",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
